@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO="brunodcc-ops/raio-x-portfolio"
+REPO="horizontes-cc/raio-x-portfolio"
 BRANCH="main"
 SKILL_DIR="$HOME/.claude/skills/raio-x-portfolio"
 

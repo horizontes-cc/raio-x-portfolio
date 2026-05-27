@@ -23,7 +23,7 @@ Uma skill pra [Claude Code](https://claude.com/claude-code) que faz auditoria es
 ### Opção 1 — One-liner (recomendado)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/brunodcc-ops/raio-x-portfolio/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/horizontes-cc/raio-x-portfolio/main/install.sh | bash
 ```
 
 ### Opção 2 — Manual
@@ -31,7 +31,7 @@ curl -fsSL https://raw.githubusercontent.com/brunodcc-ops/raio-x-portfolio/main/
 ```bash
 mkdir -p ~/.claude/skills/raio-x-portfolio
 curl -o ~/.claude/skills/raio-x-portfolio/SKILL.md \
-  https://raw.githubusercontent.com/brunodcc-ops/raio-x-portfolio/main/SKILL.md
+  https://raw.githubusercontent.com/horizontes-cc/raio-x-portfolio/main/SKILL.md
 ```
 
 Pronto. A skill é carregada automaticamente na próxima sessão do Claude Code.
